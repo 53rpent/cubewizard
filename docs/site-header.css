@@ -1,5 +1,26 @@
 /* Shared site header: title left + cube selector right (same row); primary nav row centered */
 
+.cw-deprecation-banner {
+  background: #c41212;
+  color: #fff;
+  padding: 0.9rem 1.25rem;
+}
+
+.cw-deprecation-banner p {
+  max-width: 68rem;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.cw-deprecation-banner a {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
 .header {
     background: #faf8f6;
     border-bottom: 1px solid #e8e0dc;
